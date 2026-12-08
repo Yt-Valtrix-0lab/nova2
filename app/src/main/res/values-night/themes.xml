@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TemporaryRoot" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Near-black background -->
+        <item name="android:windowBackground">#0A0A0B</item>
+        <item name="android:colorBackground">#0A0A0B</item>
+        <item name="android:statusBarColor">#0A0A0B</item>
+        <item name="android:navigationBarColor">#0A0A0B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Mint green primary -->
+        <item name="colorPrimary">#34D399</item>
+        <item name="colorOnPrimary">#06231A</item>
+        <item name="colorPrimaryContainer">#12352A</item>
+        <item name="colorOnPrimaryContainer">#A7F3D0</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">#22C55E</item>
+        <item name="colorOnSecondary">#06231A</item>
+        <item name="colorControlActivated">#34D399</item>
+
+        <!-- Neutral dark surfaces -->
+        <item name="colorSurface">#17181B</item>
+        <item name="colorOnSurface">#F5F6F7</item>
+        <item name="colorSurfaceContainer">#1B1C20</item>
+        <item name="colorSurfaceContainerHigh">#1F2126</item>
+        <item name="colorOutline">#2A2C31</item>
+
+        <!-- Preference Styling -->
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+        <item name="switchPreferenceCompatStyle">@style/Widget.Material3.CompoundButton.Switch</item>
+    </style>
+</resources>
