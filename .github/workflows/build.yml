@@ -1,0 +1,36 @@
+name: Build
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Build Temporary Root APK
+        run: ./gradlew :app:assembleDebug
+
+      - name: Find APK (shows exact location in log)
+        run: find . -name "*.apk" -type f -print
+
+      - name: Upload Temporary Root APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: TemporaryRoot
+          path: "**/*.apk"
+          if-no-files-found: error
